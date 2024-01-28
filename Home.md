@@ -102,6 +102,25 @@ local PlayersList = Lib.Functions.GetPlayersArray() -- { 3, 14, 24 } Array of Se
 
 ***
 
+## Routing Buckets
+
+**JS**
+```js
+// Players
+let src = 3;
+let BucketID = Lib.Buckets.CreateRoutingBucket(false, 'strict'); // Creates a new routing bucket with AI Population disabled & entity lockdown mode as strict. Options are ['strict', 'relaxed', 'inactive']
+let { ID, PopulationEnabled, EntityLockdownMode } = Lib.Buckets.GetRoutingBucket(BucketID); // Fetch bucket object.
+
+Lib.Buckets.SetPlayerBucket(src, BucketID);
+Lib.Buckets.ClearPlayerRoutingBucket(src); // Return player to default routing bucket.
+
+// Entities
+let vehicle = 14281;
+Lib.Buckets.SetEntityBucket(vehicle, ID);
+```
+
+***
+
 ## Player Identifiers
 
 **JS**
