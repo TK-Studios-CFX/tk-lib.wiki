@@ -2,6 +2,8 @@
 
 We are still working on documentation for TK-Lib. We hope to have something ready in the next few weeks. For the moment please check the function annotations.
 
+***
+
 ## Importing TK-Lib
 
 **JS**
@@ -13,6 +15,8 @@ const Lib = global.exports["tk-lib"].GetLib();
 ```lua
 local Lib = exports["tk-lib"]:GetLib();
 ```
+
+***
 
 ## Logger
 
@@ -39,6 +43,8 @@ Logger.alert("Alert with TK-Lib")
 Logger.debug("Debug Only Mode with TK-Lib")
 Logger.trace("Stack Trace with TK-Lib")
 ```
+
+***
 
 ## Time
 
