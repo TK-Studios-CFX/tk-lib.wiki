@@ -9,13 +9,36 @@ We are still working on documentation for TK-Lib. We hope to have something read
 const Lib = global.exports["tk-lib"].GetLib();
 const Logger = Lib.Functions.Logger("TK-Test", "Main");
 
-Logger.success("Hello World with TK-Lib")
+Logger.log("Hello World with TK-Lib")
 ```
 
 **LUA**
 ```lua
 local Lib = exports["tk-lib"]:GetLib();
-local Logger = Lib.Functions.Logger("n3-props", "Main")
+```
 
-Logger.success("Hello World with TK-Lib")
+## Logger
+
+**Available Methods**
+
+```js
+const Logger = Lib.Functions.Logger("TK-Test", "Demo")
+Logger.log("Hello World with TK-Lib")
+Logger.warn("Warning with TK-Lib")
+Logger.error("Error Message with TK-Lib")
+Logger.success("Success Message with TK-Lib")
+Logger.alert("Alert with TK-Lib")
+Logger.debug("Debug Only Mode with TK-Lib")
+Logger.trace("Stack Trace with TK-Lib")
+```
+
+```lua
+local Logger = Lib.Functions.Logger("TK-Test", "Demo")
+Logger.log("Hello World with TK-Lib")
+Logger.warn("Warning with TK-Lib")
+Logger.error("Error Message with TK-Lib")
+Logger.success("Success Message with TK-Lib")
+Logger.alert("Alert with TK-Lib")
+Logger.debug("Debug Only Mode with TK-Lib")
+Logger.trace("Stack Trace with TK-Lib")
 ```
