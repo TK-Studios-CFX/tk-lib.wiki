@@ -7,9 +7,6 @@ We are still working on documentation for TK-Lib. We hope to have something read
 **JS**
 ```js
 const Lib = global.exports["tk-lib"].GetLib();
-const Logger = Lib.Functions.Logger("TK-Test", "Main");
-
-Logger.log("Hello World with TK-Lib")
 ```
 
 **LUA**
@@ -19,19 +16,19 @@ local Lib = exports["tk-lib"]:GetLib();
 
 ## Logger
 
-**Available Methods**
-
+**JS**
 ```js
-const Logger = Lib.Functions.Logger("TK-Test", "Demo")
-Logger.log("Hello World with TK-Lib")
-Logger.warn("Warning with TK-Lib")
-Logger.error("Error Message with TK-Lib")
-Logger.success("Success Message with TK-Lib")
-Logger.alert("Alert with TK-Lib")
-Logger.debug("Debug Only Mode with TK-Lib")
-Logger.trace("Stack Trace with TK-Lib")
+const Logger = Lib.Functions.Logger("TK-Test", "Demo");
+Logger.log("Hello World with TK-Lib");
+Logger.warn("Warning with TK-Lib");
+Logger.error("Error Message with TK-Lib");
+Logger.success("Success Message with TK-Lib");
+Logger.alert("Alert with TK-Lib");
+Logger.debug("Debug Only Mode with TK-Lib");
+Logger.trace("Stack Trace with TK-Lib");
 ```
 
+**LUA**
 ```lua
 local Logger = Lib.Functions.Logger("TK-Test", "Demo")
 Logger.log("Hello World with TK-Lib")
@@ -41,4 +38,42 @@ Logger.success("Success Message with TK-Lib")
 Logger.alert("Alert with TK-Lib")
 Logger.debug("Debug Only Mode with TK-Lib")
 Logger.trace("Stack Trace with TK-Lib")
+```
+
+## Time
+
+**JS**
+```js
+const Second = Lib.Time.Second; // 1 Second in MS
+const Minute = Lib.Time.Minute; // 1 Minute in MS
+const Hour = Lib.Time.Hour; // 1 Hour in MS
+const Day = Lib.Time.Day; // 1 Day in MS
+const Week = Lib.Time.Week; // 1 Week in MS
+const Month = Lib.Time.Month; // 1 Month in MS
+const Year = Lib.Time.Year; // 1 Year in MS
+
+const CurrentEpoch = Lib.Time.GetEpoch(); // Current Epoch Time in MS
+const FullReadableTime = Lib.Time.EpochToReadableDateString(CurrentEpoch); // Readable Date String (Full)
+const ShortReadableTime = Lib.Time.EpochToShortDateString(CurrentEpoch); // DD/MM/YYYY Readable Date String (Short)
+const ReadableDateTimeString = Lib.Time.EpochToReadableDateTimeString(CurrentEpoch); // Full Date + Time
+
+const ReadableTimeString = Lib.Time.MSToReadableTimeString(Hour * 3); // 3h 0m 0s
+```
+
+**LUA**
+```lua
+local Second = Lib.Time.Second -- 1 Second in MS
+local Minute = Lib.Time.Minute -- 1 Minute in MS
+local Hour = Lib.Time.Hour -- 1 Hour in MS
+local Day = Lib.Time.Day -- 1 Day in MS
+local Week = Lib.Time.Week -- 1 Week in MS
+local Month = Lib.Time.Month -- 1 Month in MS
+local Year = Lib.Time.Year -- 1 Year in MS
+
+local CurrentEpoch = Lib.Time.GetEpoch() -- Current Epoch Time in MS
+local FullReadableTime = Lib.Time.EpochToReadableDateString(CurrentEpoch) -- Readable Date String (Full)
+local ShortReadableTime = Lib.Time.EpochToShortDateString(CurrentEpoch) -- DD/MM/YYYY Readable Date String (Short)
+local ReadableDateTimeString = Lib.Time.EpochToReadableDateTimeString(CurrentEpoch) -- Full Date + Time
+
+local ReadableTimeString = Lib.Time.MSToReadableTimeString(Hour * 3) -- 3h 0m 0s
 ```
