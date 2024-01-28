@@ -83,3 +83,49 @@ local ReadableDateTimeString = Lib.Time.EpochToReadableDateTimeString(CurrentEpo
 
 local ReadableTimeString = Lib.Time.MSToReadableTimeString(Hour * 3) -- 3h 0m 0s
 ```
+
+***
+
+## Maths
+
+**JS**
+```js
+let DummyArray = [ 1, 2, 3 ];
+
+Lib.Maths.AverageArray(DummyArray); // 2
+Lib.Maths.MinArray(DummyArray); // 1
+Lib.Maths.MaxArray(DummyArray); // 3
+```
+
+**LUA**
+```lua
+local DummyArray = { 1, 2, 3 }
+
+Lib.Maths.AverageArray(DummyArray) -- 2
+Lib.Maths.MinArray(DummyArray) -- 1
+Lib.Maths.MaxArray(DummyArray) -- 3
+```
+
+***
+
+## Money
+
+**JS**
+```js
+let source = 3;
+
+let PlayerCash = Lib.Functions.GetMoney(3, 'cash'); // Get players 'cash'
+Lib.Functions.SetMoney(3, 'cash', 100); // Set player's 'cash' to 100
+Lib.Functions.AddMoney(3, 'bank', 150); // Gives player $150 'bank' money
+let Success = Lib.Functions.RemoveMoney(3, 'bank', 150); // Removes $150 from player, returns false if player does not have enough money.
+```
+
+**LUA**
+```lua
+local source = 3
+
+local PlayerCash = Lib.Functions.GetMoney(3, 'cash') -- Get players 'cash'
+Lib.Functions.SetMoney(3, 'cash', 100) -- Set player's 'cash' to 100
+Lib.Functions.AddMoney(3, 'bank', 150) -- Gives player $150 'bank' money
+local Success = Lib.Functions.RemoveMoney(3, 'bank', 150) -- Removes $150 from player, returns false if player does not have enough money.
+```
