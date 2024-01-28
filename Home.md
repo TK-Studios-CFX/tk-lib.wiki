@@ -116,7 +116,7 @@ Lib.Buckets.ClearPlayerRoutingBucket(src); // Return player to default routing b
 
 // Entities
 let vehicle = 14281;
-Lib.Buckets.SetEntityBucket(vehicle, ID);
+Lib.Buckets.SetEntityBucket(vehicle, BucketID);
 ```
 
 ***
