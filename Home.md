@@ -39,6 +39,7 @@ Lib.Functions.Notify(3, 'error', 'Do ya like jazz?', Lib.Time.Second * 5) -- Sen
 **JS**
 ```js
 const Logger = Lib.Functions.Logger("TK-Test", "Demo");
+
 Logger.log("Hello World with TK-Lib");
 Logger.warn("Warning with TK-Lib");
 Logger.error("Error Message with TK-Lib");
@@ -51,6 +52,7 @@ Logger.trace("Stack Trace with TK-Lib");
 **LUA**
 ```lua
 local Logger = Lib.Functions.Logger("TK-Test", "Demo")
+
 Logger.log("Hello World with TK-Lib")
 Logger.warn("Warning with TK-Lib")
 Logger.error("Error Message with TK-Lib")
