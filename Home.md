@@ -18,6 +18,22 @@ local Lib = exports["tk-lib"]:GetLib();
 
 ***
 
+## Notifications
+
+**JS**
+```js
+Lib.Functions.Notify(3, 'success', 'Test?', 3000); // Send an error notification to player 3 lasting for 3 seconds.
+Lib.Functions.Notify(3, 'error', 'Do ya like jazz?', Lib.Time.Second * 5); // Send an error notification to player 3 lasting for 5 seconds.
+```
+
+**LUA**
+```lua
+Lib.Functions.Notify(3, 'success', 'Test?', 3000) -- Send an error notification to player 3 lasting for 3 seconds.
+Lib.Functions.Notify(3, 'error', 'Do ya like jazz?', Lib.Time.Second * 5) -- Send an error notification to player 3 lasting for 5 seconds.
+```
+
+***
+
 ## Logger
 
 **JS**
@@ -42,6 +58,58 @@ Logger.success("Success Message with TK-Lib")
 Logger.alert("Alert with TK-Lib")
 Logger.debug("Debug Only Mode with TK-Lib")
 Logger.trace("Stack Trace with TK-Lib")
+```
+
+***
+
+## Items
+
+**JS**
+```js
+let HasItem = Lib.Functions.HasItem(3, "weapon_combatpistol", 1); // Returns true if Server ID 3 has a combat pistol.
+
+Lib.Functions.AddItem(3, 'weapon_hatchet', 1); // Gives a hatchet to Server ID 3.
+Lib.Functions.AddItem(3, 'weapon_combatpistol', 1, 5, {}); // Gives 1 combat pistol to Server ID 3 in slot 5 with no metadata.
+
+let ItemRemoved = Lib.Functions.RemoveItem(3, 'weapon_hatchet', 1); // Removes 1 hatchet from Server ID 3.
+```
+
+**LUA**
+```lua
+local HasItem = Lib.Functions.HasItem(3, "weapon_combatpistol", 1) -- Returns true if Server ID 3 has a combat pistol.
+
+Lib.Functions.AddItem(3, 'weapon_hatchet', 1) -- Gives a hatchet to Server ID 3.
+Lib.Functions.AddItem(3, 'weapon_combatpistol', 1, 5, {}) -- Gives 1 combat pistol to Server ID 3 in slot 5 with no metadata.
+
+local ItemRemoved = Lib.Functions.RemoveItem(3, 'weapon_hatchet', 1) -- Removes 1 hatchet from Server ID 3.
+```
+
+***
+
+## Player List
+
+**JS**
+```js
+let PlayersList = Lib.Functions.GetPlayersArray(); // [ 3, 14, 24 ] Array of Server IDs.
+```
+
+**LUA**
+```lua
+local PlayersList = Lib.Functions.GetPlayersArray() -- { 3, 14, 24 } Array of Server IDs.
+```
+
+***
+
+## Player Identifiers
+
+**JS**
+```js
+let DiscordID = Lib.Functions.GetPlayerIdentifier(3, 'discord'); // Gets the discord identifier of Server ID 3.
+```
+
+**LUA**
+```lua
+local DiscordID = Lib.Functions.GetPlayerIdentifier(3, 'discord') -- Gets the discord identifier of Server ID 3.
 ```
 
 ***
