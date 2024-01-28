@@ -2,7 +2,7 @@
 
 We are still working on documentation for TK-Lib. We hope to have something ready in the next few weeks. For the moment please check the function annotations.
 
-## Getting Started
+## Importing TK-Lib
 
 **JS**
 ```js
