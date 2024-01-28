@@ -129,3 +129,17 @@ Lib.Functions.SetMoney(3, 'cash', 100) -- Set player's 'cash' to 100
 Lib.Functions.AddMoney(3, 'bank', 150) -- Gives player $150 'bank' money
 local Success = Lib.Functions.RemoveMoney(3, 'bank', 150) -- Removes $150 from player, returns false if player does not have enough money.
 ```
+
+***
+
+## Kicking Players
+
+**JS**
+```js
+Lib.Functions.KickPlayer(3, 'Attempted Abuse'); // Kick Server ID 3 for 'Attempted Abuse'
+```
+
+**LUA**
+```lua
+Lib.Functions.KickPlayer(3, 'Attempted Abuse') -- Kick Server ID 3 for 'Attempted Abuse'
+```
