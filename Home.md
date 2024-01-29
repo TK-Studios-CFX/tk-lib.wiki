@@ -184,6 +184,19 @@ let DummyArray = [ 1, 2, 3 ];
 Lib.Maths.AverageArray(DummyArray); // 2
 Lib.Maths.MinArray(DummyArray); // 1
 Lib.Maths.MaxArray(DummyArray); // 3
+
+let Vec2 = Lib.Maths.Vector2(0, 0) // X, Y
+let Vec4 = Lib.Maths.Vector3(4, 4, 4); // X, Y, Z
+let Vec4 = Lib.Maths.Vector4(4, 4, 4, 270); // X, Y, Z, W
+
+let Pos1 = Lib.Maths.Vector3(0, 0, 0); // X, Y, Z
+let Pos2 = Lib.Maths.Vector3(4, 4, 4); // X, Y, Z
+
+Lib.Maths.Distance2D(Pos1.x, Pos1.y, Pos2.x, Pos2.y); // Distance between 2 X,Y Coordinate Sets
+Lib.Maths.DistanceVector2(Pos1, Pos2); // Distance between 2 vector2 coordinates.
+
+Lib.Maths.Distance3D(Pos1.x, Pos1.y, Pos1.z, Pos2.x, Pos2.y, Pos2.z); // Distance between 2 X,Y,Z Coordinate Sets (X1, Y1, Z1, X2, Y2, Z2)
+Lib.Maths.DistanceVector3(Pos1, Pos2); // Distance between 2 vector3 coordinates.
 ```
 
 **LUA**
@@ -193,6 +206,15 @@ local DummyArray = { 1, 2, 3 }
 Lib.Maths.AverageArray(DummyArray) -- 2
 Lib.Maths.MinArray(DummyArray) -- 1
 Lib.Maths.MaxArray(DummyArray) -- 3
+
+local Pos1 = vector3(0, 0, 0)
+local Pos2 = vector3(4, 4, 4)
+
+It is faster to do calculations of distance between vectors with lua's natives so they have not been provided as examples as it is not encouraged.
+
+Lib.Maths.Distance2D(Pos1.x, Pos1.y, Pos2.x, Pos2.y) -- Distance between 2 x, y Coordinate Sets
+
+Lib.Maths.Distance3D(Pos1.x, Pos1.y, Pos1.z, Pos2.x, Pos2.y, Pos2.z) -- Distance between 2 x, y, z Coordinate Sets (X1, Y1, Z1, X2, Y2, Z2)
 ```
 
 ***
