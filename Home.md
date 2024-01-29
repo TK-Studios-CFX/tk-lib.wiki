@@ -210,7 +210,7 @@ Lib.Maths.MaxArray(DummyArray) -- 3
 local Pos1 = vector3(0, 0, 0)
 local Pos2 = vector3(4, 4, 4)
 
-It is faster to do calculations of distance between vectors with lua's natives so they have not been provided as examples as it is not encouraged.
+-- It is faster to do calculations of distance between vectors with lua's natives so they have not been provided as examples as it is not encouraged.
 
 Lib.Maths.Distance2D(Pos1.x, Pos1.y, Pos2.x, Pos2.y) -- Distance between 2 x, y Coordinate Sets
 
