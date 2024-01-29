@@ -221,6 +221,12 @@ Lib.Maths.Distance3D(Pos1.x, Pos1.y, Pos1.z, Pos2.x, Pos2.y, Pos2.z) -- Distance
 
 ## Currency Formatting
 
+Accepted Currencies are:
+
+```md
+USD, EUR, GBP, AUD, CAD, JPY, CHF, CNY, SEK, NZD, NOK, MXN, SGD, HKD, KRW, TRY, INR, RUB, BRL, ZAR, PLN
+```
+
 **JS**
 ```js
 let Amount = 5000;
