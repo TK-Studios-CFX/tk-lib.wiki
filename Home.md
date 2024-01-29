@@ -219,6 +219,24 @@ Lib.Maths.Distance3D(Pos1.x, Pos1.y, Pos1.z, Pos2.x, Pos2.y, Pos2.z) -- Distance
 
 ***
 
+## Currency Formatting
+
+**JS**
+```js
+let Amount = 5000;
+let Currency = "USD";
+let FormattedCurrency = Lib.Maths.FormatAsCurrency(Amount, Currency); // $5,000.00
+```
+
+**LUA**
+```lua
+local Amount = 5000
+local Currency = "USD"
+local FormattedCurrency = Lib.Maths.FormatAsCurrency(Amount, Currency); // $5,000.00
+```
+
+***
+
 ## Money
 
 **JS**
