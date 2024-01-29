@@ -238,7 +238,7 @@ let FormattedCurrency = Lib.Maths.FormatAsCurrency(Amount, Currency); // $5,000.
 ```lua
 local Amount = 5000
 local Currency = "USD"
-local FormattedCurrency = Lib.Maths.FormatAsCurrency(Amount, Currency); // $5,000.00
+local FormattedCurrency = Lib.Maths.FormatAsCurrency(Amount, Currency) -- $5,000.00
 ```
 
 ***
